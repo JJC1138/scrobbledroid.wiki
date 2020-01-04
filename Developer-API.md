@@ -52,7 +52,7 @@ The action should be broadcast when music starts playing, when it is stopped or 
 # Example
 
 Here is a minimal example showing how to broadcast a playing track's details:
-```java
+```
 Intent i = new Intent("net.jjc1138.android.scrobbler.action.MUSIC_STATUS");
 
 i.putExtra("playing", true);
